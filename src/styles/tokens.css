@@ -1,0 +1,11 @@
+:root {
+  --pika-yellow: #f8d030;
+  --pika-red: #e03e2f;
+  --pika-brown: #9c6b3c;
+  --pika-blue: #4b7bd0;
+  --ink: #2a2a2a;
+  --muted: #888;
+  --card: #ffffff;
+  --radius: 12px;
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}

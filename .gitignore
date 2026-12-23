@@ -1,0 +1,12 @@
+node_modules
+dist
+src-tauri/target
+src-tauri/gen
+
+# 版权素材不随仓库公开（设计文档 §9）
+public/assets
+src-tauri/icons
+src-tauri/icon-src.png
+
+# 编辑器/会话附件
+.trae

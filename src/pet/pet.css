@@ -1,0 +1,108 @@
+.pet-app {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: grab;
+}
+
+.pet-stage {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.pet-bubble {
+  position: absolute;
+  top: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 4;
+  max-width: 92%;
+  padding: 2px 10px;
+  border-radius: 12px;
+  background: #fff;
+  border: 2px solid var(--pika-yellow);
+  font-size: 12px;
+  font-weight: 700;
+  color: #333;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  pointer-events: none;
+}
+
+.pet-sprite {
+  width: 80%;
+  height: auto;
+  pointer-events: none;
+}
+
+.pet-progress {
+  width: 78%;
+  height: 10px;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.pet-progress-fill {
+  height: 100%;
+  background: var(--pika-blue);
+  transition: width 0.3s ease;
+}
+
+.pet-progress-fill.full {
+  background: var(--pika-yellow);
+}
+
+.pet-progress-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #333;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.9);
+}
+
+/* 提醒中的「喝了」按钮 / 记录后的「撤销」按钮 */
+.pet-drunk-btn,
+.pet-undo-btn {
+  position: absolute;
+  z-index: 6;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.pet-drunk-btn {
+  bottom: 34px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 6px 16px;
+  background: var(--pika-red);
+  color: #fff;
+  font-size: 14px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+}
+
+.pet-undo-btn {
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 3px 12px;
+  background: rgba(40, 40, 40, 0.82);
+  color: #fff;
+  font-size: 12px;
+}
+
+.pet-undo-btn:hover {
+  background: rgba(40, 40, 40, 0.95);
+}
